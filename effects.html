@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121820">
+  <title>Effect Asset Studio · Fantasy of the Realms</title>
+  <script type="module" crossorigin src="./assets/effects-Dnp-pAen.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/SkillArt-BzmNy7eI.js">
+  <link rel="stylesheet" crossorigin href="./assets/SkillArt-CVGBQtKP.css">
+  <link rel="stylesheet" crossorigin href="./assets/effects-CoLMzJid.css">
+</head>
+<body>
+  <div id="studio">
+    <header class="studio-header">
+      <div class="brand">
+        <span class="eyebrow">FANTASY OF THE REALMS</span>
+        <h1>이펙트 에셋 스튜디오</h1>
+      </div>
+      <nav class="mode-tabs" aria-label="보기 전환">
+        <button id="tab-skills" type="button" aria-pressed="true">스킬 이펙트 그리드 <span id="count-skills"></span></button>
+        <button id="tab-assets" type="button" aria-pressed="false">이펙트 에셋 라이브러리 <span id="count-assets"></span></button>
+      </nav>
+      <div class="global-controls">
+        <button id="toggle-play" type="button" aria-pressed="false">일시정지</button>
+        <select id="speed-select" aria-label="재생 배속">
+          <option value="1">1.0× 속도</option>
+          <option value="0.5">0.5× 슬로우</option>
+          <option value="0.25">0.25× 정밀</option>
+        </select>
+        <button id="toggle-bg" type="button" aria-pressed="false">투명 체커</button>
+        <button id="export-manifest" type="button">JSON 내보내기</button>
+        <a class="back-link" href="./index.html">← 게임으로</a>
+      </div>
+    </header>
+
+    <section class="toolbar" aria-label="필터 및 검색">
+      <input id="search" type="search" placeholder="스킬명, ID, 이펙트 에셋명 검색..." autocomplete="off">
+      <div id="primary-filters" class="pill-row"></div>
+      <div id="secondary-filters" class="select-row"></div>
+      <div id="active-asset-chip" class="active-chip" hidden></div>
+      <span id="visible-count" class="result-count"></span>
+    </section>
+
+    <main id="grid" class="studio-grid" aria-live="polite"></main>
+
+    <div id="inspector" class="inspector" hidden role="dialog" aria-modal="true" aria-labelledby="inspector-title">
+      <div class="inspector-panel">
+        <header>
+          <div>
+            <span id="inspector-meta" class="eyebrow"></span>
+            <h2 id="inspector-title"></h2>
+          </div>
+          <button id="inspector-close" type="button">닫기</button>
+        </header>
+        <div id="inspector-body"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
