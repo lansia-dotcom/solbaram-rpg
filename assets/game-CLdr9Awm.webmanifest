@@ -1,0 +1,11 @@
+{
+  "name": "판타지 오브 더 렐름즈",
+  "short_name": "렐름즈",
+  "lang": "ko",
+  "start_url": "../",
+  "scope": "../",
+  "display": "fullscreen",
+  "background_color": "#10141b",
+  "theme_color": "#152e33",
+  "orientation": "landscape"
+}
